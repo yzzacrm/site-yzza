@@ -10,7 +10,9 @@
     'seguranca': 'Segurança',
     'como-comecamos': 'Como começamos',
     'contato': 'Contato',
-    'privacidade': 'Privacidade'
+    'privacidade': 'Privacidade',
+    'planos': 'Planos',
+    'termos': 'Termos de Uso'
   };
   function pagina() {
     var p = location.pathname.split('/').pop() || 'index.html';
@@ -35,7 +37,7 @@
   }
   if (s.caminho[s.caminho.length - 1] !== atual) s.caminho.push(atual);
   if (s.caminho.length > 40) s.caminho = s.caminho.slice(-40);
-  if (atual !== 'contato' && atual !== 'privacidade') s.ultimaProduto = atual;
+  if (atual !== 'contato' && atual !== 'privacidade' && atual !== 'termos') s.ultimaProduto = atual;
   gravar(s);
 
   /* todo link para contato.html leva de qual página o clique saiu */

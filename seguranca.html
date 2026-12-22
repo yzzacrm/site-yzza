@@ -287,16 +287,114 @@ html.js .rv.in{opacity:1;transform:none}
  *{transition-duration:.01ms!important}
 }
 
+
+/* ===== cadastro, planos, medição (dez/2026) ===== */
+.nav__acts{display:flex;align-items:center;gap:22px}
+.nav__in{font:500 13px/1 var(--sans);letter-spacing:.02em;opacity:.8;transition:opacity .2s}
+.nav__in:hover{opacity:1}
+.cta-note{font-size:14px;line-height:1.4;opacity:.7}
+.hero .cta-note{margin-top:16px;color:rgba(255,242,234,.82);max-width:40ch}
+.sec-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:44px}
+.band .cta-row{margin-top:0}
+.foot .wrap{grid-template-columns:1.4fr 1fr 1fr 1fr}
+.foot .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;text-transform:none;letter-spacing:.02em;font-size:13px;opacity:.6}
+.foot .base a{display:inline;padding:0;opacity:1;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:1000px){
+ .nav ul,.nav__in{display:none}
+ .menu-btn{display:block}
+ .nav .btn{display:inline-flex}
+ .nav__acts{margin-left:auto;gap:10px}
+ .nav .btn{padding:11px 16px;font-size:13px}
+}
+@media (max-width:900px){.foot .wrap{grid-template-columns:1fr 1fr}.foot .wrap>div:first-child{grid-column:1/-1}.foot .base{grid-column:1/-1}}
+@media (max-width:480px){.foot .wrap{grid-template-columns:1fr}}
+
+/* planos */
+.sw{display:inline-flex;margin-top:34px;border:1px solid var(--line-d);border-radius:999px;padding:4px}
+.sw button{font:500 14px/1 var(--sans);color:var(--cream);background:none;border:0;border-radius:999px;padding:13px 20px;min-height:44px;cursor:pointer;opacity:.75;transition:background .25s,opacity .25s}
+.sw button[aria-pressed=true]{background:var(--red);opacity:1;color:#fff}
+.sw small{font-size:12px;opacity:.85;margin-left:6px}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:44px;border-top:1px solid var(--ln)}
+.plan{display:flex;flex-direction:column;padding:30px 26px 36px 0;min-width:0}
+.plan+.plan{border-left:1px solid var(--ln);padding-left:26px}
+.plan.hl{position:relative}
+.plan.hl::before{content:'';position:absolute;left:0;right:0;top:-1px;height:2px;background:var(--acc)}
+.plan .tag{display:inline-block;align-self:flex-start;margin-bottom:14px;background:var(--red);color:#fff;font:500 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border-radius:999px}
+.plan .tag.blank{visibility:hidden}
+.plan h3{font-size:28px;letter-spacing:-.035em}
+.plan .pr{margin-top:20px;font:500 clamp(40px,3.6vw,54px)/1 var(--sans);letter-spacing:-.06em}
+.plan .pr small{font-size:.38em;letter-spacing:-.01em;font-weight:500;opacity:.7;margin-left:4px}
+.plan .impl{margin-top:8px;font-size:15px;line-height:1.4;min-height:2.8em;opacity:.78}
+.plan .inc{margin:18px 0 26px;font-size:16px}
+.plan .inc li{border-top:1px solid var(--ln);padding:11px 0;opacity:.88}
+.plan .inc li:last-child{border-bottom:1px solid var(--ln)}
+.plan .acts{margin-top:auto;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.plan .acts .btn{width:100%}
+.plan .acts .more{margin-top:0}
+.cmp{width:100%;border-collapse:collapse;margin-top:48px;font-size:16px}
+.cmp th,.cmp td{text-align:left;padding:15px 14px 15px 0;border-top:1px solid var(--ln);vertical-align:top}
+.cmp thead th{font:500 12px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--acc);border-top:0;padding-bottom:16px}
+.cmp tbody th{font-weight:500;width:36%}
+.cmp td{width:21%}
+.cmp td.n{opacity:.5}
+.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:1px solid var(--ln)}
+.cmpnote{margin-top:18px;font-size:15px;opacity:.7;max-width:70ch}
+.faq{margin-top:48px;max-width:860px}
+.faq details{border-top:1px solid var(--ln)}
+.faq details:last-child{border-bottom:1px solid var(--ln)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 clamp(19px,2vw,23px)/1.2 var(--sans);letter-spacing:-.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font:500 28px/1 var(--sans);color:var(--acc);flex:none;transition:transform .3s var(--out)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{padding:0 0 26px;max-width:68ch;opacity:.82}
+.faq .a p+p{margin-top:10px}
+.faq .a a{text-decoration:underline;text-underline-offset:3px}
+.pm.plans{margin-top:48px}
+.pm .plan{padding:26px 22px 8px 0}
+.pm .plan+.plan{padding-left:22px}
+.pm h3{font-size:22px}
+.pm .pr{font-size:clamp(34px,3vw,44px);margin-top:14px}
+.pm .impl{min-height:0;margin-top:10px}
+@media (max-width:1100px){
+ .plans{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .plan:nth-child(odd){border-left:0;padding-left:0}
+ .plan:nth-child(even){border-left:1px solid var(--ln);padding-left:26px}
+ .plan:nth-child(n+3){border-top:1px solid var(--ln)}
+ .plan.hl::before{top:-1px}
+}
+@media (max-width:680px){
+ .plans{grid-template-columns:1fr}
+ .plan,.plan+.plan,.plan:nth-child(even),.plan:nth-child(odd){border-left:0;padding-left:0;padding-right:0}
+ .plan+.plan{border-top:1px solid var(--ln)}
+ .plan .tag.blank{display:none}
+ .plan .impl{min-height:0}
+ .cmp{font-size:14px}
+ .cmp th,.cmp td{padding:13px 8px 13px 0}
+ .cmp thead th{font-size:10.5px;letter-spacing:.08em}
+ .cmp tbody th{width:34%}
+ .pm .plan,.pm .plan+.plan{padding:22px 0}
+ .sec-cta .btn,.cta-row .btn{width:100%}
+ .sw{display:flex}.sw button{flex:1;padding:13px 10px}
+}
+
+/* aviso de cookies */
+.ck-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:620px;background:#141011;color:var(--cream);border:1px solid var(--line-d);border-radius:18px;padding:20px 22px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.ck-bar p{font-size:15px;line-height:1.5;opacity:.88}
+.ck-bar a{text-decoration:underline;text-underline-offset:3px}
+.ck-bar .row2{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.ck-bar .btn{padding:12px 20px;min-height:44px;font-size:14px}
+.ck-bar .btn-line{background:transparent;color:var(--cream);border-color:rgba(255,255,255,.35)}
+@media (max-width:520px){.ck-bar .btn{flex:1}}
 </style>
 </head>
 <body>
 <header class="nav" role="banner">
 <a class="logo" href="index.html" aria-label="Yzza CRM, início"><img src="logo-yzza-branco.png" alt="Yzza" width="73" height="26"></a>
-<ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="crm.html">O CRM</a></li><li><a href="ia.html">IA</a></li><li><a href="seguranca.html" aria-current="page">Segurança</a></li><li><a href="como-comecamos.html">Como começamos</a></li></ul>
-<a class="btn btn-red" href="contato.html">Desenhar meu mapa</a>
+<ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="crm.html">O CRM</a></li><li><a href="ia.html">IA</a></li><li><a href="planos.html">Planos</a></li><li><a href="seguranca.html" aria-current="page">Segurança</a></li><li><a href="como-comecamos.html">Como começamos</a></li></ul>
+<div class="nav__acts"><a class="nav__in" href="https://crm.yzzacrm.com.br/login" data-ev="entrar" data-origem="site-menu" rel="noopener">Entrar</a><a class="btn btn-red" href="https://crm.yzzacrm.com.br/cadastro?plano=profissional&amp;origem=site-menu" data-ev="teste_gratis" data-origem="site-menu" data-plano="profissional" rel="noopener">Teste grátis</a></div>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer">Menu</button>
 </header>
-<nav id="drawer" aria-label="Menu"><a href="quem-somos.html">Quem somos</a><a href="crm.html">O CRM</a><a href="ia.html">IA</a><a href="seguranca.html">Segurança</a><a href="como-comecamos.html">Como começamos</a><a class="btn btn-red" href="contato.html">Quero desenhar meu mapa</a></nav>
+<nav id="drawer" aria-label="Menu"><a href="quem-somos.html">Quem somos</a><a href="crm.html">O CRM</a><a href="ia.html">IA</a><a href="planos.html">Planos</a><a href="seguranca.html">Segurança</a><a href="como-comecamos.html">Como começamos</a><a href="https://crm.yzzacrm.com.br/login" data-ev="entrar" data-origem="site-menu" rel="noopener">Entrar</a><a class="btn btn-red" href="https://crm.yzzacrm.com.br/cadastro?plano=profissional&amp;origem=site-menu" data-ev="teste_gratis" data-origem="site-menu" data-plano="profissional" rel="noopener">Teste grátis por 14 dias</a><a class="btn btn-line" href="planos.html">Ver os planos</a></nav>
 <main>
 <section class="sec phero">
 <div class="wrap">
@@ -328,21 +426,27 @@ html.js .rv.in{opacity:1;transform:none}
 <h2 class="t-title">Vamos desenhar o mapa da sua jornada.</h2>
 <p class="t-lead">É o primeiro passo e já mostra onde os seus leads estão parados hoje. A partir dele, o resto do sistema se monta.</p>
 </div>
-<div><a class="btn btn-red" href="contato.html">Quero desenhar meu mapa</a></div>
+<div class="cta-row"><a class="btn btn-red" href="https://crm.yzzacrm.com.br/cadastro?plano=profissional&amp;origem=site-seguranca" data-ev="teste_gratis" data-origem="site-seguranca" data-plano="profissional" rel="noopener">Teste grátis por 14 dias</a><a class="btn btn-line" href="planos.html">Ver os planos</a></div>
 </div>
 </section>
 </main>
 <footer class="foot">
 <div class="wrap">
 <div><img src="logo-yzza-branco.png" alt="Yzza" width="83" height="30"><p>O CRM que organiza a sua venda inteira, com IA onde ela ajuda.</p></div>
-<div><h4>Navegar</h4><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="crm.html">O CRM</a></li><li><a href="ia.html">IA</a></li><li><a href="seguranca.html">Segurança</a></li><li><a href="como-comecamos.html">Como começamos</a></li></ul></div>
-<div><h4>Falar com a Yzza</h4><ul>
-<li><a href="contato.html">Desenhar meu mapa</a></li>
-<li><a href="privacidade.html">Privacidade</a></li></ul></div>
-<div class="base">Yzza CRM · yzzacrm.com.br</div>
+<div><h4>Navegar</h4><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="crm.html">O CRM</a></li><li><a href="ia.html">IA</a></li><li><a href="planos.html">Planos</a></li><li><a href="seguranca.html">Segurança</a></li><li><a href="como-comecamos.html">Como começamos</a></li></ul></div>
+<div><h4>Começar</h4><ul>
+<li><a href="https://crm.yzzacrm.com.br/cadastro?plano=profissional&amp;origem=site-rodape" data-ev="teste_gratis" data-origem="site-rodape" data-plano="profissional" rel="noopener">Teste grátis por 14 dias</a></li>
+<li><a href="https://crm.yzzacrm.com.br/login" data-ev="entrar" data-origem="site-rodape" rel="noopener">Entrar</a></li>
+<li><a href="contato.html">Desenhar meu mapa</a></li></ul></div>
+<div><h4>Legal</h4><ul>
+<li><a href="https://crm.yzzacrm.com.br/termos" rel="noopener">Termos de Uso</a></li>
+<li><a href="https://crm.yzzacrm.com.br/privacidade" rel="noopener">Política de Privacidade</a></li>
+<li><a href="privacidade.html">Privacidade deste site</a></li></ul></div>
+<div class="base"><span>Papin Growth Ltda · CNPJ 62.474.926/0001-76 · São Paulo/SP</span><span><a href="mailto:comercial@dompartnergrowth.com.br">comercial@dompartnergrowth.com.br</a> · <a href="https://wa.me/5511949901200?text=Oi%2C%20quero%20saber%20mais%20sobre%20a%20Yzza" data-ev="falar_yzza" data-origem="site-rodape" rel="noopener">WhatsApp (11) 94990-1200</a></span></div>
 </div>
 </footer>
 <script src="rastreio.js"></script>
+<script src="medicao.js" defer></script>
 <script>
 (function () {
   var d = document;
