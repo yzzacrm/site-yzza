@@ -447,6 +447,28 @@ html.js .rv.in{opacity:1;transform:none}
 .pcd button[aria-current=true]{opacity:1;background:rgba(255,255,255,.1)}
 @media (max-width:680px){.pcs{--cw:min(300px,70vw);--gap:12px;padding-bottom:48px}.pcd button{padding:10px 9px;font-size:13px}.pcnav{gap:8px}}
 @media (prefers-reduced-motion:reduce){.pcs .pc{animation:none}}
+
+/* v5: celular, cartão do tamanho da tela */
+@media (max-width:680px){
+.pcar{margin-inline:calc(-1 * var(--pad))}
+.pcs{--cw:calc(100vw - 32px);--gap:10px;padding:30px 0 22px}
+.pcs .pc{padding:22px 20px 18px;border-radius:24px}
+.pc h3{font-size:26px}
+.pc .tg{margin-top:6px;font-size:14px;min-height:0}
+.pc .pr{margin-top:12px;font-size:42px}
+.pc .impl{margin-top:4px;font-size:13px;min-height:1.4em}
+.pc .tot{display:none}
+.pc .lim{margin-top:14px;gap:9px}
+.pc .lim li{font-size:14px;gap:10px}
+.pc .lim svg{width:18px;height:18px}
+.pc .acts{margin-top:16px;gap:8px}
+.pc .acts .btn{padding-block:13px}
+.pc .ft{padding-top:14px}
+.pc .ft h4{padding-top:14px;margin-bottom:10px;font-size:15px}
+.pc .ck{gap:8px}
+.pc .ck li{font-size:14px}
+.pcnav{margin-top:0}
+}
 </style>
 </head>
 <body>
