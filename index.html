@@ -471,6 +471,17 @@ html.js .rv.in{opacity:1;transform:none}
 .pc .ck li{font-size:14px}
 .pcnav{margin-top:0}
 }
+
+/* premium: escolha da mensalidade */
+.pbase{border:0;margin:22px 0 0;padding:0;display:grid;gap:8px}
+.pbase legend{font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin-bottom:10px;padding:0}
+.po{display:flex;align-items:baseline;gap:8px;padding:11px 14px;border:1.5px solid rgba(0,0,0,.18);border-radius:14px;cursor:pointer;font-size:16px;position:relative}
+.po input{position:absolute;opacity:0;pointer-events:none}
+.po .pn{font-weight:600;flex:1}
+.po .pp{font-weight:700}
+.po small{opacity:.7}
+.po:has(input:checked){border-color:currentColor;background:rgba(0,0,0,.07);box-shadow:inset 0 0 0 1px currentColor}
+.po:has(input:focus-visible){outline:2px solid currentColor;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -585,13 +596,14 @@ html.js .rv.in{opacity:1;transform:none}
 </div>
 <div class="pc conv">
 <span class="pill cv">Mais conversão</span><h3>Premium</h3>
-<p class="tg">A Yzza monta a jornada e deixa tudo pronto para você.</p>
-<p class="pr" data-m="R$ 397" data-a="R$ 331"><span class="v">R$ 397</span><small class="per">/mês</small></p>
-<p class="impl" data-m="Mais R$ 4.000 de implantação, uma vez." data-a="Mais R$ 4.000 de implantação, uma vez. Contrato de 12 meses.">Mais R$ 4.000 de implantação, uma vez.</p>
-<a class="tot" href="planos.html#regras">Como funciona a cobrança?</a>
-<ul class="lim"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5Z"/></svg><span><b>5</b> usuários</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7Zm7 12l1 2.9 2.9 1-2.9 1-1 2.9-1-2.9-2.9-1 2.9-1Z"/></svg><span>IA com <b>20 milhões</b> de tokens por mês para a equipe (cerca de 2.500 leads)</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/></svg><span>5 WhatsApps</span></li></ul>
-<div class="acts"><a class="btn btn-line" href="contato.html" data-ev="falar_yzza" data-origem="site-home">Falar com a Yzza</a><a class="more" href="https://wa.me/5511949901200?text=Oi%2C%20quero%20saber%20do%20plano%20Premium%20da%20Yzza" data-ev="falar_yzza" data-origem="site-home-whatsapp" rel="noopener">Chamar no WhatsApp</a></div>
-<div class="ft"><h4>Tudo do Equipe +</h4><ul class="ck"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Consultoria com a Yzza</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Desenho da jornada de compra</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Kanban, workflow e roleta montados</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>IA personalizada com os seus produtos</span></li></ul></div>
+<p class="tg">A Yzza monta a sua jornada e deixa tudo pronto. Depois, você paga a mensalidade do plano que escolher.</p>
+<p class="pr" data-fixed><span class="v">R$ 4.000</span><small class="per">implantação, uma vez</small></p>
+<p class="impl" data-fixed>Consultoria com a Yzza grátis, no Premium.</p>
+<a class="tot" href="#regras">Como funciona a cobrança?</a>
+<fieldset class="pbase" id="pbase"><legend>Escolha a mensalidade</legend><label class="po"><input type="radio" name="pbase" value="essencial" data-u="2" data-t="4 milhões" data-l="500" data-n="Essencial"><span class="pn">Essencial</span><span class="pp" data-m="R$ 197" data-a="R$ 164">R$ 197</span><small>/mês</small></label><label class="po"><input type="radio" name="pbase" value="profissional" data-u="5" data-t="20 milhões" data-l="2.500" data-n="Profissional" checked><span class="pn">Profissional</span><span class="pp" data-m="R$ 397" data-a="R$ 331">R$ 397</span><small>/mês</small></label><label class="po"><input type="radio" name="pbase" value="equipe" data-u="15" data-t="75 milhões" data-l="9.375" data-n="Equipe"><span class="pn">Equipe</span><span class="pp" data-m="R$ 797" data-a="R$ 664">R$ 797</span><small>/mês</small></label></fieldset>
+<ul class="lim" id="pbaselim"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span><b>5</b> usuários</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>IA com <b>20 milhões</b> de tokens por mês para a equipe (cerca de 2.500 leads)</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>5 WhatsApps</span></li></ul>
+<div class="acts"><a class="btn btn-line" id="pwa-btn" href="contato.html" data-ev="falar_yzza" data-origem="site-home">Falar com a Yzza</a><a class="more" id="pwa" href="https://wa.me/5511949901200?text=Oi%2C%20quero%20o%20Premium%20da%20Yzza%20com%20a%20mensalidade%20do%20plano%20Profissional" data-ev="falar_yzza" data-origem="site-home-whatsapp" rel="noopener">Chamar no WhatsApp</a></div>
+<div class="ft"><h4>Feito pela Yzza</h4><ul class="ck"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Consultoria com a Yzza, sem custo</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Desenho da jornada de compra</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Kanban, workflow e roleta montados</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>IA personalizada com os seus produtos</span></li></ul></div>
 </div>
 </div>
 <div class="pcnav"><button type="button" class="pcb" data-d="-1" aria-label="Plano anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="pcd" role="group" aria-label="Escolher plano"><button type="button" data-i="0">Essencial</button><button type="button" data-i="1">Profissional</button><button type="button" data-i="2">Equipe</button><button type="button" data-i="3">Premium</button></div><button type="button" class="pcb" data-d="1" aria-label="Próximo plano"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
@@ -834,6 +846,21 @@ window.addEventListener('pointerup',function(){if(!down)return;down=false;sc.cla
 sc.addEventListener('click',function(e){if(moved>5){moved=0;return}var c=e.target.closest('.pc');if(c&&!e.target.closest('a,button')){go(cards.indexOf(c))}});
 function start(){go(1,true);upd()}
 start();window.addEventListener('load',start);window.addEventListener('resize',function(){go(cur,true)});
+})();
+</script>
+<script>
+(function(){
+  var g=document.getElementById('pbase'); if(!g) return;
+  var lim=document.getElementById('pbaselim'), wa=document.getElementById('pwa');
+  function upd(){
+    var r=g.querySelector('input:checked'); if(!r) return;
+    var sp=lim.querySelectorAll('span');
+    sp[0].innerHTML='<b>'+r.dataset.u+'</b> usuários';
+    sp[1].innerHTML='IA com <b>'+r.dataset.t+'</b> de tokens por mês para a equipe (cerca de '+r.dataset.l+' leads)';
+    sp[2].textContent=r.dataset.u+' WhatsApps';
+    wa.href='https://wa.me/5511949901200?text='+encodeURIComponent('Oi, quero o Premium da Yzza com a mensalidade do plano '+r.dataset.n);
+  }
+  g.addEventListener('change',upd); upd();
 })();
 </script>
 </body>

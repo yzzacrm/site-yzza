@@ -469,6 +469,17 @@ html.js .rv.in{opacity:1;transform:none}
 .pc .ck li{font-size:14px}
 .pcnav{margin-top:0}
 }
+
+/* premium: escolha da mensalidade */
+.pbase{border:0;margin:22px 0 0;padding:0;display:grid;gap:8px}
+.pbase legend{font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin-bottom:10px;padding:0}
+.po{display:flex;align-items:baseline;gap:8px;padding:11px 14px;border:1.5px solid rgba(0,0,0,.18);border-radius:14px;cursor:pointer;font-size:16px;position:relative}
+.po input{position:absolute;opacity:0;pointer-events:none}
+.po .pn{font-weight:600;flex:1}
+.po .pp{font-weight:700}
+.po small{opacity:.7}
+.po:has(input:checked){border-color:currentColor;background:rgba(0,0,0,.07);box-shadow:inset 0 0 0 1px currentColor}
+.po:has(input:focus-visible){outline:2px solid currentColor;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -521,13 +532,14 @@ html.js .rv.in{opacity:1;transform:none}
 </div>
 <div class="pc conv">
 <span class="pill cv">Mais conversão</span><h3>Premium</h3>
-<p class="tg">A Yzza monta a jornada e deixa tudo pronto para você.</p>
-<p class="pr" data-m="R$ 397" data-a="R$ 331"><span class="v">R$ 397</span><small class="per">/mês</small></p>
-<p class="impl" data-m="Mais R$ 4.000 de implantação, uma vez." data-a="Mais R$ 4.000 de implantação, uma vez. Contrato de 12 meses.">Mais R$ 4.000 de implantação, uma vez.</p>
+<p class="tg">A Yzza monta a sua jornada e deixa tudo pronto. Depois, você paga a mensalidade do plano que escolher.</p>
+<p class="pr" data-fixed><span class="v">R$ 4.000</span><small class="per">implantação, uma vez</small></p>
+<p class="impl" data-fixed>Consultoria com a Yzza grátis, no Premium.</p>
 <a class="tot" href="#regras">Como funciona a cobrança?</a>
-<ul class="lim"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5Z"/></svg><span><b>5</b> usuários</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7Zm7 12l1 2.9 2.9 1-2.9 1-1 2.9-1-2.9-2.9-1 2.9-1Z"/></svg><span>IA com <b>20 milhões</b> de tokens por mês para a equipe (cerca de 2.500 leads)</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/></svg><span>5 WhatsApps</span></li></ul>
-<div class="acts"><a class="btn btn-line" href="contato.html" data-ev="falar_yzza" data-origem="site-planos">Falar com a Yzza</a><a class="more" href="https://wa.me/5511949901200?text=Oi%2C%20quero%20saber%20do%20plano%20Premium%20da%20Yzza" data-ev="falar_yzza" data-origem="site-planos-whatsapp" rel="noopener">Chamar no WhatsApp</a></div>
-<div class="ft"><h4>Tudo do Equipe +</h4><ul class="ck"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Consultoria com a Yzza</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Desenho da jornada de compra</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Kanban, workflow e roleta montados</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>IA personalizada com os seus produtos</span></li></ul></div>
+<fieldset class="pbase" id="pbase"><legend>Escolha a mensalidade</legend><label class="po"><input type="radio" name="pbase" value="essencial" data-u="2" data-t="4 milhões" data-l="500" data-n="Essencial"><span class="pn">Essencial</span><span class="pp" data-m="R$ 197" data-a="R$ 164">R$ 197</span><small>/mês</small></label><label class="po"><input type="radio" name="pbase" value="profissional" data-u="5" data-t="20 milhões" data-l="2.500" data-n="Profissional" checked><span class="pn">Profissional</span><span class="pp" data-m="R$ 397" data-a="R$ 331">R$ 397</span><small>/mês</small></label><label class="po"><input type="radio" name="pbase" value="equipe" data-u="15" data-t="75 milhões" data-l="9.375" data-n="Equipe"><span class="pn">Equipe</span><span class="pp" data-m="R$ 797" data-a="R$ 664">R$ 797</span><small>/mês</small></label></fieldset>
+<ul class="lim" id="pbaselim"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span><b>5</b> usuários</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>IA com <b>20 milhões</b> de tokens por mês para a equipe (cerca de 2.500 leads)</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>5 WhatsApps</span></li></ul>
+<div class="acts"><a class="btn btn-line" id="pwa-btn" href="contato.html" data-ev="falar_yzza" data-origem="site-planos">Falar com a Yzza</a><a class="more" id="pwa" href="https://wa.me/5511949901200?text=Oi%2C%20quero%20o%20Premium%20da%20Yzza%20com%20a%20mensalidade%20do%20plano%20Profissional" data-ev="falar_yzza" data-origem="site-planos-whatsapp" rel="noopener">Chamar no WhatsApp</a></div>
+<div class="ft"><h4>Feito pela Yzza</h4><ul class="ck"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Consultoria com a Yzza, sem custo</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Desenho da jornada de compra</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Kanban, workflow e roleta montados</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>IA personalizada com os seus produtos</span></li></ul></div>
 </div>
 </div>
 <div class="pcnav"><button type="button" class="pcb" data-d="-1" aria-label="Plano anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="pcd" role="group" aria-label="Escolher plano"><button type="button" data-i="0">Essencial</button><button type="button" data-i="1">Profissional</button><button type="button" data-i="2">Equipe</button><button type="button" data-i="3">Premium</button></div><button type="button" class="pcb" data-d="1" aria-label="Próximo plano"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
@@ -581,7 +593,7 @@ html.js .rv.in{opacity:1;transform:none}
 <div class="wrap">
 <p class="t-label">Tokens de IA e recargas</p>
 <h2 class="t-title">A IA de cada usuário tem o seu próprio saldo</h2>
-<p class="t-lead">Cada plano inclui tokens de IA por mês: 4 milhões no Essencial (cerca de 500 leads), 20 milhões no Profissional e no Premium (cerca de 2.500) e 75 milhões no Equipe (cerca de 9.375). É uma estimativa, porque depende do tamanho das conversas.</p>
+<p class="t-lead">Cada plano inclui tokens de IA por mês: 4 milhões no Essencial (cerca de 500 leads), 20 milhões no Profissional (cerca de 2.500) e 75 milhões no Equipe (cerca de 9.375). No Premium valem os tokens do plano que você escolher. É uma estimativa, porque depende do tamanho das conversas.</p>
 <div class="cols3">
 <div><h3>Só pausa a IA dele</h3><p>Quando os tokens de uma pessoa acabam, só a IA dela pausa. A empresa e os outros usuários seguem normais.</p></div>
 <div><h3>Aviso antes de acabar</h3><p>O cliente é avisado cerca de 5 dias antes de os tokens acabarem.</p></div>
@@ -595,7 +607,7 @@ html.js .rv.in{opacity:1;transform:none}
 <div>
 <p class="t-label">Premium</p>
 <h2 class="t-title">Quer a Yzza montando tudo para você?</h2>
-<p class="t-lead">Consultoria com a Yzza: a gente desenha a jornada de compra do seu negócio, monta o Kanban, o workflow e a roleta de leads e personaliza a IA com os seus produtos. R$ 397 por mês, mais R$ 4.000 de implantação, uma vez.</p>
+<p class="t-lead">Consultoria com a Yzza, sem custo: a gente desenha a jornada de compra do seu negócio, monta o Kanban, o workflow e a roleta de leads e personaliza a IA com os seus produtos. Você paga R$ 4.000 de implantação, uma vez, e depois a mensalidade do plano que escolher: Essencial, Profissional ou Equipe.</p>
 <div class="cta-row"><a class="btn btn-red" href="contato.html" data-ev="falar_yzza" data-origem="site-planos">Falar com a Yzza</a><a class="more" href="https://wa.me/5511949901200?text=Oi%2C%20quero%20saber%20do%20plano%20Premium%20da%20Yzza" data-ev="falar_yzza" data-origem="site-planos-whatsapp" rel="noopener" style="margin-top:0">Chamar no WhatsApp</a></div>
 </div>
 <ul class="bul" style="max-width:none">
@@ -624,7 +636,7 @@ html.js .rv.in{opacity:1;transform:none}
 <div class="wrap">
 <p class="t-label">Perguntas frequentes</p>
 <h2 class="t-title">O que as pessoas perguntam antes de começar</h2>
-<div class="faq"><details><summary>Como funciona o teste grátis?</summary><div class="a"><p>Você cria a conta em cerca de 2 minutos e já entra no sistema, na tela Primeiros passos. O teste dura 14 dias e não pede cartão.</p><p>Sem pagamento, o acesso fecha no fim do teste. Os seus dados ficam guardados.</p></div></details><details><summary>Preciso de cartão para testar?</summary><div class="a"><p>Não. O teste grátis de 14 dias começa sem cartão e sem cobrança.</p></div></details><details><summary>Posso cancelar?</summary><div class="a"><p>Mensal: a qualquer momento, sem fidelidade. Anual: cancelar antes dos 12 meses tem multa de 10% do que faltar.</p><p>O pedido é feito pelo WhatsApp (11) 94990-1200 ou pelo e-mail <a href="mailto:comercial@dompartnergrowth.com.br">comercial@dompartnergrowth.com.br</a>, e o acesso vale até o fim do período pago.</p></div></details><details><summary>O que acontece com os meus dados se eu cancelar?</summary><div class="a"><p>Os seus dados continuam guardados e você pode pedir uma cópia. O tratamento dos dados está descrito na <a href="https://crm.yzzacrm.com.br/privacidade" rel="noopener">Política de Privacidade</a> do sistema.</p></div></details><details><summary>Como eu conecto o WhatsApp?</summary><div class="a"><p>Pelo QR code, em Aparelhos conectados, em menos de um minuto. Você conecta um número de WhatsApp por usuário: 2 no Essencial, 5 no Profissional, 15 no Equipe e 5 no Premium.</p><p>A conexão é feita pelo QR code do WhatsApp e não pela API oficial da Meta. Por isso ela serve para atender e acompanhar os seus leads, não para disparo em massa, que pode levar a Meta a restringir o número.</p></div></details><details><summary>A IA responde sozinha?</summary><div class="a"><p>Ela já vem configurada, mas desligada. Quando você revisar e ligar, ela passa a fazer o primeiro atendimento. Dá para ligar e desligar a IA em cada conversa, e a sua equipe assume quando quiser.</p><p>A IA vem com 4 milhões de tokens por mês no Essencial (cerca de 500 leads), 20 milhões no Profissional (cerca de 2.500) e 75 milhões no Equipe (cerca de 9.375). É uma estimativa. Veja a seção de tokens e recargas.</p></div></details><details><summary>Posso trocar de plano?</summary><div class="a"><p>Fale com a Yzza pelo WhatsApp ou pelo formulário de contato e a gente indica o plano certo para o seu volume de leads e o tamanho da equipe. Cada usuário a mais custa R$ 39 por mês.</p></div></details><details><summary>O que acontece quando os tokens acabam?</summary><div class="a"><p>Só a IA do usuário que ficou sem tokens pausa. A empresa e os outros usuários seguem normais, e o cliente é avisado cerca de 5 dias antes. É só fazer uma recarga para a IA voltar.</p></div></details><details><summary>Como faço uma recarga?</summary><div class="a"><p>O administrador compra a recarga para cada usuário, dentro do sistema. As opções são 3 milhões de tokens por R$ 29, 10 milhões por R$ 89 e 30 milhões por R$ 239, que não vencem.</p><p>A recarga pode ser avulsa, mensal ou automática quando o saldo ficar baixo, com cartão de crédito.</p></div></details><details><summary>Como eu pago?</summary><div class="a"><p>No mensal, você recebe uma fatura todo mês e paga por Pix, boleto ou cartão, em uma página segura do Asaas. No anual, você pode cadastrar o cartão de crédito e o valor é debitado automaticamente todo mês, ou pagar cada fatura por Pix ou boleto. A Yzza não guarda dados de cartão, e este site também não coleta senha nem dados de pagamento. Depois do vencimento, há 5 dias de tolerância para o atraso.</p></div></details></div>
+<div class="faq"><details><summary>Como funciona o teste grátis?</summary><div class="a"><p>Você cria a conta em cerca de 2 minutos e já entra no sistema, na tela Primeiros passos. O teste dura 14 dias e não pede cartão.</p><p>Sem pagamento, o acesso fecha no fim do teste. Os seus dados ficam guardados.</p></div></details><details><summary>Preciso de cartão para testar?</summary><div class="a"><p>Não. O teste grátis de 14 dias começa sem cartão e sem cobrança.</p></div></details><details><summary>Posso cancelar?</summary><div class="a"><p>Mensal: a qualquer momento, sem fidelidade. Anual: cancelar antes dos 12 meses tem multa de 10% do que faltar.</p><p>O pedido é feito pelo WhatsApp (11) 94990-1200 ou pelo e-mail <a href="mailto:comercial@dompartnergrowth.com.br">comercial@dompartnergrowth.com.br</a>, e o acesso vale até o fim do período pago.</p></div></details><details><summary>O que acontece com os meus dados se eu cancelar?</summary><div class="a"><p>Os seus dados continuam guardados e você pode pedir uma cópia. O tratamento dos dados está descrito na <a href="https://crm.yzzacrm.com.br/privacidade" rel="noopener">Política de Privacidade</a> do sistema.</p></div></details><details><summary>Como eu conecto o WhatsApp?</summary><div class="a"><p>Pelo QR code, em Aparelhos conectados, em menos de um minuto. Você conecta um número de WhatsApp por usuário: 2 no Essencial, 5 no Profissional e 15 no Equipe. No Premium vale o número do plano que você escolher.</p><p>A conexão é feita pelo QR code do WhatsApp e não pela API oficial da Meta. Por isso ela serve para atender e acompanhar os seus leads, não para disparo em massa, que pode levar a Meta a restringir o número.</p></div></details><details><summary>A IA responde sozinha?</summary><div class="a"><p>Ela já vem configurada, mas desligada. Quando você revisar e ligar, ela passa a fazer o primeiro atendimento. Dá para ligar e desligar a IA em cada conversa, e a sua equipe assume quando quiser.</p><p>A IA vem com 4 milhões de tokens por mês no Essencial (cerca de 500 leads), 20 milhões no Profissional (cerca de 2.500) e 75 milhões no Equipe (cerca de 9.375). É uma estimativa. Veja a seção de tokens e recargas.</p></div></details><details><summary>Posso trocar de plano?</summary><div class="a"><p>Fale com a Yzza pelo WhatsApp ou pelo formulário de contato e a gente indica o plano certo para o seu volume de leads e o tamanho da equipe. Cada usuário a mais custa R$ 39 por mês.</p></div></details><details><summary>O que acontece quando os tokens acabam?</summary><div class="a"><p>Só a IA do usuário que ficou sem tokens pausa. A empresa e os outros usuários seguem normais, e o cliente é avisado cerca de 5 dias antes. É só fazer uma recarga para a IA voltar.</p></div></details><details><summary>Como faço uma recarga?</summary><div class="a"><p>O administrador compra a recarga para cada usuário, dentro do sistema. As opções são 3 milhões de tokens por R$ 29, 10 milhões por R$ 89 e 30 milhões por R$ 239, que não vencem.</p><p>A recarga pode ser avulsa, mensal ou automática quando o saldo ficar baixo, com cartão de crédito.</p></div></details><details><summary>Como eu pago?</summary><div class="a"><p>No mensal, você recebe uma fatura todo mês e paga por Pix, boleto ou cartão, em uma página segura do Asaas. No anual, você pode cadastrar o cartão de crédito e o valor é debitado automaticamente todo mês, ou pagar cada fatura por Pix ou boleto. A Yzza não guarda dados de cartão, e este site também não coleta senha nem dados de pagamento. Depois do vencimento, há 5 dias de tolerância para o atraso.</p></div></details></div>
 </div>
 </section>
 
@@ -709,13 +721,14 @@ html.js .rv.in{opacity:1;transform:none}
   function set(c) {
     bs.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-ciclo') === c ? 'true' : 'false'); });
     pl.querySelectorAll('.pr').forEach(function (e) {
-      e.querySelector('.v').textContent = e.getAttribute(c === 'anual' ? 'data-a' : 'data-m');
+      if(e.hasAttribute('data-fixed'))return; e.querySelector('.v').textContent = e.getAttribute(c === 'anual' ? 'data-a' : 'data-m');
       e.querySelector('.per').textContent = '/mês';
     });
     pl.querySelectorAll('.impl[data-a]').forEach(function (e) {
       var t = e.getAttribute(c === 'anual' ? 'data-a' : 'data-m');
       e.innerHTML = t || '&nbsp;';
     });
+    document.querySelectorAll('.pp').forEach(function(e){ e.textContent = e.getAttribute(c === 'anual' ? 'data-a' : 'data-m'); });
     var bn = document.getElementById('billnote'); if (bn) bn.textContent = c === 'anual' ? 'Anual: 12 meses de contrato, cobrado todo mês. Cadastre o cartão de crédito para o débito ser automático, ou pague cada fatura por Pix ou boleto. Cancelar antes dos 12 meses tem multa de 10% do que faltar.' : 'Mensal: fatura todo mês, sem fidelidade e sem débito automático. Pague por Pix, boleto ou cartão.';
     document.querySelectorAll('a[data-assinar]').forEach(function (a) {
       a.href = a.href.replace(/ciclo=[a-z]+/, 'ciclo=' + c);
@@ -747,6 +760,21 @@ window.addEventListener('pointerup',function(){if(!down)return;down=false;sc.cla
 sc.addEventListener('click',function(e){if(moved>5){moved=0;return}var c=e.target.closest('.pc');if(c&&!e.target.closest('a,button')){go(cards.indexOf(c))}});
 function start(){go(1,true);upd()}
 start();window.addEventListener('load',start);window.addEventListener('resize',function(){go(cur,true)});
+})();
+</script>
+<script>
+(function(){
+  var g=document.getElementById('pbase'); if(!g) return;
+  var lim=document.getElementById('pbaselim'), wa=document.getElementById('pwa');
+  function upd(){
+    var r=g.querySelector('input:checked'); if(!r) return;
+    var sp=lim.querySelectorAll('span');
+    sp[0].innerHTML='<b>'+r.dataset.u+'</b> usuários';
+    sp[1].innerHTML='IA com <b>'+r.dataset.t+'</b> de tokens por mês para a equipe (cerca de '+r.dataset.l+' leads)';
+    sp[2].textContent=r.dataset.u+' WhatsApps';
+    wa.href='https://wa.me/5511949901200?text='+encodeURIComponent('Oi, quero o Premium da Yzza com a mensalidade do plano '+r.dataset.n);
+  }
+  g.addEventListener('change',upd); upd();
 })();
 </script>
 </body>
