@@ -482,6 +482,35 @@ html.js .rv.in{opacity:1;transform:none}
 .po small{opacity:.7}
 .po:has(input:checked){border-color:currentColor;background:rgba(0,0,0,.07);box-shadow:inset 0 0 0 1px currentColor}
 .po:has(input:focus-visible){outline:2px solid currentColor;outline-offset:2px}
+
+/* v6: celular, tudo cabe na tela */
+@media (max-width:680px){
+.pcs{padding:24px 0 14px}
+.pcs .pc{padding:18px 18px 14px}
+.pc h3{font-size:22px}
+.pc .tg{margin-top:4px;font-size:13px;line-height:1.3}
+.pc .pr{margin-top:8px;font-size:34px}
+.pc .impl{margin-top:2px;font-size:12px;min-height:1.2em;line-height:1.25}
+.pc .lim{margin-top:10px;gap:6px}
+.pc .lim li{font-size:13px;gap:8px;line-height:1.25}
+.pc .lim svg{width:16px;height:16px}
+.pc .acts{margin-top:12px;gap:4px}
+.pc .acts .btn{padding-block:10px;font-size:15px}
+.pc .acts .more{font-size:14px}
+.pc .ft{padding-top:8px;margin-top:10px}
+.pc .ft h4{padding-top:10px;margin-bottom:7px;font-size:13px}
+.pc .ck{gap:5px}
+.pc .ck li{font-size:12.5px;gap:8px;line-height:1.25}
+.pc .ck svg{width:14px;height:14px}
+.pbase{margin-top:10px;gap:5px}
+.pbase legend{font-size:11px;margin-bottom:6px}
+.po{padding:7px 12px;font-size:14px;border-radius:12px}
+.pill{font-size:11px}
+}
+
+@media (max-width:680px){
+.pcs{--cw:calc(100vw - 84px);--gap:8px}
+}
 </style>
 </head>
 <body>
@@ -602,7 +631,7 @@ html.js .rv.in{opacity:1;transform:none}
 <a class="tot" href="#regras">Como funciona a cobrança?</a>
 <fieldset class="pbase" id="pbase"><legend>Escolha a mensalidade</legend><label class="po"><input type="radio" name="pbase" value="essencial" data-u="2" data-t="4 milhões" data-l="500" data-n="Essencial"><span class="pn">Essencial</span><span class="pp" data-m="R$ 197" data-a="R$ 164">R$ 197</span><small>/mês</small></label><label class="po"><input type="radio" name="pbase" value="profissional" data-u="5" data-t="20 milhões" data-l="2.500" data-n="Profissional" checked><span class="pn">Profissional</span><span class="pp" data-m="R$ 397" data-a="R$ 331">R$ 397</span><small>/mês</small></label><label class="po"><input type="radio" name="pbase" value="equipe" data-u="15" data-t="75 milhões" data-l="9.375" data-n="Equipe"><span class="pn">Equipe</span><span class="pp" data-m="R$ 797" data-a="R$ 664">R$ 797</span><small>/mês</small></label></fieldset>
 <ul class="lim" id="pbaselim"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span><b>5</b> usuários</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>IA com <b>20 milhões</b> de tokens por mês para a equipe (cerca de 2.500 leads)</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>5 WhatsApps</span></li></ul>
-<div class="acts"><a class="btn btn-line" id="pwa-btn" href="contato.html" data-ev="falar_yzza" data-origem="site-home">Falar com a Yzza</a><a class="more" id="pwa" href="https://wa.me/5511949901200?text=Oi%2C%20quero%20o%20Premium%20da%20Yzza%20com%20a%20mensalidade%20do%20plano%20Profissional" data-ev="falar_yzza" data-origem="site-home-whatsapp" rel="noopener">Chamar no WhatsApp</a></div>
+<div class="acts"><a class="btn btn-line" id="pwa-btn" href="contato.html" data-ev="falar_yzza" data-origem="site-home">Falar com a Yzza</a></div>
 <div class="ft"><h4>Feito pela Yzza</h4><ul class="ck"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Consultoria com a Yzza, sem custo</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Desenho da jornada de compra</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Kanban, workflow e roleta montados</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>IA personalizada com os seus produtos</span></li></ul></div>
 </div>
 </div>
@@ -851,16 +880,33 @@ start();window.addEventListener('load',start);window.addEventListener('resize',f
 <script>
 (function(){
   var g=document.getElementById('pbase'); if(!g) return;
-  var lim=document.getElementById('pbaselim'), wa=document.getElementById('pwa');
+  var lim=document.getElementById('pbaselim'), wa=document.getElementById('pwa-btn');
   function upd(){
     var r=g.querySelector('input:checked'); if(!r) return;
     var sp=lim.querySelectorAll('span');
     sp[0].innerHTML='<b>'+r.dataset.u+'</b> usuários';
     sp[1].innerHTML='IA com <b>'+r.dataset.t+'</b> de tokens por mês para a equipe (cerca de '+r.dataset.l+' leads)';
     sp[2].textContent=r.dataset.u+' WhatsApps';
-    wa.href='https://wa.me/5511949901200?text='+encodeURIComponent('Oi, quero o Premium da Yzza com a mensalidade do plano '+r.dataset.n);
+    wa.href='contato.html?plano='+r.value;
   }
   g.addEventListener('change',upd); upd();
+})();
+</script>
+<script>
+(function(){
+  var pcs=document.querySelector('.pcs'); if(!pcs) return;
+  var mq=window.matchMedia('(max-width:680px)');
+  function fit(){
+    var cards=pcs.querySelectorAll('.pc'), kids=[];
+    cards.forEach(function(c){ Array.prototype.forEach.call(c.children,function(k){ k.style.zoom=''; kids.push(k); }); });
+    if(!mq.matches) return;
+    var h=0; cards.forEach(function(c){ c.style.height='auto'; h=Math.max(h,c.offsetHeight); c.style.height=''; });
+    var avail=window.innerHeight-150;
+    var z=Math.max(.72,Math.min(1,avail/h));
+    if(z<1) kids.forEach(function(k){ k.style.zoom=z; });
+  }
+  fit(); window.addEventListener('resize',fit); window.addEventListener('load',fit);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
 })();
 </script>
 </body>
