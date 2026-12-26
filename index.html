@@ -631,7 +631,7 @@ html.js .rv.in{opacity:1;transform:none}
 <a class="tot" href="#regras">Como funciona a cobrança?</a>
 <fieldset class="pbase" id="pbase"><legend>Escolha a mensalidade</legend><label class="po"><input type="radio" name="pbase" value="essencial" data-u="2" data-t="4 milhões" data-l="500" data-n="Essencial"><span class="pn">Essencial</span><span class="pp" data-m="R$ 197" data-a="R$ 164">R$ 197</span><small>/mês</small></label><label class="po"><input type="radio" name="pbase" value="profissional" data-u="5" data-t="20 milhões" data-l="2.500" data-n="Profissional" checked><span class="pn">Profissional</span><span class="pp" data-m="R$ 397" data-a="R$ 331">R$ 397</span><small>/mês</small></label><label class="po"><input type="radio" name="pbase" value="equipe" data-u="15" data-t="75 milhões" data-l="9.375" data-n="Equipe"><span class="pn">Equipe</span><span class="pp" data-m="R$ 797" data-a="R$ 664">R$ 797</span><small>/mês</small></label></fieldset>
 <ul class="lim" id="pbaselim"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span><b>5</b> usuários</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>IA com <b>20 milhões</b> de tokens por mês para a equipe (cerca de 2.500 leads)</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>5 WhatsApps</span></li></ul>
-<div class="acts"><a class="btn btn-line" id="pwa-btn" href="contato.html" data-ev="falar_yzza" data-origem="site-home">Falar com a Yzza</a></div>
+<div class="acts"><a class="btn btn-line" id="pwa-btn" href="contato.html?interesse=Premium%20com%20a%20mensalidade%20do%20plano%20Profissional" data-ev="falar_yzza" data-origem="site-home">Falar com a Yzza</a></div>
 <div class="ft"><h4>Feito pela Yzza</h4><ul class="ck"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Consultoria com a Yzza, sem custo</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Desenho da jornada de compra</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>Kanban, workflow e roleta montados</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7Z"/></svg><span>IA personalizada com os seus produtos</span></li></ul></div>
 </div>
 </div>
@@ -686,7 +686,7 @@ html.js .rv.in{opacity:1;transform:none}
 <li><a href="https://crm.yzzacrm.com.br/termos" rel="noopener">Termos de Uso</a></li>
 <li><a href="https://crm.yzzacrm.com.br/privacidade" rel="noopener">Política de Privacidade</a></li>
 <li><a href="privacidade.html">Privacidade deste site</a></li></ul></div>
-<div class="base"><span>Papin Growth Ltda · CNPJ 62.474.926/0001-76 · São Paulo/SP</span><span><a href="mailto:comercial@dompartnergrowth.com.br">comercial@dompartnergrowth.com.br</a> · <a href="https://wa.me/5511949901200?text=Oi%2C%20quero%20saber%20mais%20sobre%20a%20Yzza" data-ev="falar_yzza" data-origem="site-rodape" rel="noopener">WhatsApp (11) 94990-1200</a></span></div>
+<div class="base"><span>Papin Growth Ltda · CNPJ 62.474.926/0001-76 · São Paulo/SP</span><span><a href="mailto:comercial@dompartnergrowth.com.br">comercial@dompartnergrowth.com.br</a></span></div>
 </div>
 </footer>
 <script src="rastreio.js"></script>
@@ -887,7 +887,7 @@ start();window.addEventListener('load',start);window.addEventListener('resize',f
     sp[0].innerHTML='<b>'+r.dataset.u+'</b> usuários';
     sp[1].innerHTML='IA com <b>'+r.dataset.t+'</b> de tokens por mês para a equipe (cerca de '+r.dataset.l+' leads)';
     sp[2].textContent=r.dataset.u+' WhatsApps';
-    wa.href='contato.html?plano='+r.value;
+    wa.href='contato.html?interesse='+encodeURIComponent('Premium com a mensalidade do plano '+r.dataset.n);
   }
   g.addEventListener('change',upd); upd();
 })();
